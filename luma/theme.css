@@ -1,0 +1,8 @@
+/* Keep transparent app layers transparent. Never paint individual containers. */
+html[data-tm-filter] { filter:var(--tm-filter) !important }
+html[data-tm-paper] { background-color:white !important }
+html[data-tm-invert] :is(img, video, canvas, [role="img"]:not(svg), [style*="background-image: url"]):not([role="img"] *, [style*="background-image: url"] *) {
+  filter: invert(1) hue-rotate(180deg) !important;
+}
+html[data-tm-contrast] :focus-visible { outline:3px solid currentColor !important; outline-offset:2px !important }
+html[data-tm-contrast] a[href] { text-decoration:underline !important }

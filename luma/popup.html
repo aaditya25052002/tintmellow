@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Tintmellow</title>
+<link rel="stylesheet" href="popup.css">
+<header><img src="48.png" width="34" height="34" alt="">Tintmellow</header>
+<p id="site"></p>
+<fieldset disabled>
+<button id="dark" role="switch" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg>Dark mode<i></i></button>
+<button id="contrast" role="switch" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path fill="currentColor" d="M12 3a9 9 0 0 0 0 18Z"/></svg>High contrast<i></i></button>
+<button id="warm" role="switch" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4M4 4l3 3m10 10 3 3M4 20l3-3M17 7l3-3"/></svg>Warm reading<i></i></button>
+<label>Brightness <input id="brightness" type="range" min="50" max="120"><output for="brightness"></output></label>
+<details><summary>Timing &amp; color</summary>
+<label>Dark mode<select id="auto"><option value="manual">Manual</option><option value="system">Follow system</option><option value="schedule">Schedule</option></select></label>
+<section hidden><label>From<input id="start" type="time" required></label><label>To<input id="end" type="time" required></label></section>
+<label>Custom tint<input id="tint" type="color"></label>
+<label>Intensity<input id="strength" type="range" min="0" max="30"><output for="strength"></output></label>
+</details>
+<div><small role="status">Saved on this device</small><button id="reset">Reset site</button></div>
+</fieldset>
+<script src="settings.js"></script>
+<script src="popup.js"></script>
+</html>

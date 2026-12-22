@@ -1,0 +1,56 @@
+{
+  "manifest_version": 3,
+  "name": "Tintmellow \u2014 Dark Mode & High Contrast",
+  "version": "1.2.0",
+  "description": "Adjust contrast and dark mode independently for each website.",
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "icons": {
+    "16": "16.png",
+    "48": "48.png",
+    "128": "128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Tintmellow"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "css": [
+        "theme.css"
+      ],
+      "js": [
+        "settings.js",
+        "theme.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "background": {
+    "service_worker": "shortcuts.js"
+  },
+  "commands": {
+    "dark": {
+      "suggested_key": {
+        "default": "Alt+Shift+D"
+      },
+      "description": "Toggle dark mode"
+    },
+    "contrast": {
+      "suggested_key": {
+        "default": "Alt+Shift+H"
+      },
+      "description": "Toggle high contrast"
+    }
+  }
+}

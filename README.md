@@ -20,4 +20,8 @@ The extension uses Manifest V3, JavaScript and CSS with no build step. Reload it
 
 Run `node tests/tintmellow.cjs` from the repository root with playwright-core available and CHROMIUM_PATH set to your Chromium executable. The smoke test uses a simulated chat page.
 
-Package a clean checkout with `(cd luma && zip ../tintmellow.zip *.js *.css *.html *.json *.png)`. Store assets, [listing notes](store/listing.md) and the [privacy policy](store/privacy.html) live separately in `store/`.
+Package a clean checkout with `(cd luma && zip ../tintmellow.zip *.js *.css *.html *.json *.png && zip -j ../tintmellow.zip ../LICENSE)`. Store assets, [listing notes](store/listing.md) and the [privacy policy](store/privacy.html) live separately in `store/`.
+
+## License
+
+Tintmellow is available under the [MIT License](LICENSE).

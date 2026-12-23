@@ -1,8 +1,18 @@
-/* Keep transparent app layers transparent. Never paint individual containers. */
 html[data-tm-filter] { filter:var(--tm-filter) !important }
 html[data-tm-paper] { background-color:white !important }
-html[data-tm-invert] :is(img, video, canvas, [role="img"]:not(svg), [style*="background-image: url"]):not([role="img"] *, [style*="background-image: url"] *) {
-  filter: invert(1) hue-rotate(180deg) !important;
+/* Small transparent icons need the same inversion as the surrounding text. */
+html[data-tm-invert] :is(video,canvas,img[data-tm-photo]) {
+  filter:invert(1) hue-rotate(180deg) !important;
 }
-html[data-tm-contrast] :focus-visible { outline:3px solid currentColor !important; outline-offset:2px !important }
-html[data-tm-contrast] a[href] { text-decoration:underline !important }
+html[data-tm-contrast] {
+  & :focus-visible { outline:3px solid currentColor !important; outline-offset:2px !important }
+  & a[href] { text-decoration:underline !important }
+  & :is(p,li,td,th,label,button,input,textarea,h1,h2,h3,h4,h5,h6,a[href]) {
+    -webkit-text-fill-color:oklch(from currentColor clamp(0, (l - .6) * 1.5 + .6, 1) c h) !important;
+  }
+  & [data-tm-edge~="top"] { border-top-color:currentColor !important }
+  & [data-tm-edge~="right"] { border-right-color:currentColor !important }
+  & [data-tm-edge~="bottom"] { border-bottom-color:currentColor !important }
+  & [data-tm-edge~="left"] { border-left-color:currentColor !important }
+  & [data-tm-edge~="line"] { background-color:currentColor !important; opacity:1 !important }
+}

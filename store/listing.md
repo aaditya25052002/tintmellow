@@ -1,4 +1,4 @@
-# Tintmellow 1.2.0 submission notes
+# Tintmellow 1.2.1 submission notes
 
 Upload tintmellow.zip only. Keep this folder separate. Suggested category is Accessibility, language English, distribution free. Start unlisted for a link-based test or choose Public for search visibility. Verify the publisher contact before submitting.
 

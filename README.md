@@ -18,7 +18,7 @@ Chrome restricts extensions on internal pages and the Web Store. Page filters ma
 
 The extension uses Manifest V3, JavaScript and CSS with no build step. Reload it in Chrome and refresh the test page after changes.
 
-Run `node tests/tintmellow.cjs` from the repository root with playwright-core available and CHROMIUM_PATH set to your Chromium executable. The smoke test uses a simulated chat page.
+Run `node tests/tintmellow.cjs` and `node tests/edges.cjs` from the repository root with playwright-core and pngjs available and CHROMIUM_PATH set to your Chromium executable. The smoke test uses a simulated chat page.
 
 Package a clean checkout with `(cd luma && zip ../tintmellow.zip *.js *.css *.html *.json *.png && zip -j ../tintmellow.zip ../LICENSE)`. Store assets, [listing notes](store/listing.md) and the [privacy policy](store/privacy.html) live separately in `store/`.
 

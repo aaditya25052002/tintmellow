@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Tintmellow \u2014 Dark Mode & High Contrast",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Adjust contrast and dark mode independently for each website.",
   "permissions": [
     "storage",
